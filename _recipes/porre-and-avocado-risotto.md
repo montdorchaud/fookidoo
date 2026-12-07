@@ -51,9 +51,12 @@ steps:
 - text: Remove simmering basket and fold through avocado and lemon juice
 - text: Serve hot
 notes: ''
+image: assets/recipes/porre-and-avocado-risotto.jpg
 ---
 
 # Porre and avocado risotto
+
+![Porre and avocado risotto]({{ page.image | relative_url }})
 
 A creamy risotto for two with leek (porre) and avocado instead of butter.
 
