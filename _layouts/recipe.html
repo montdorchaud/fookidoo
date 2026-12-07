@@ -47,7 +47,7 @@ layout: base
   {% if site.tm_lang == "de" %}{{ page.servings }} Portionen{% else %}{{ page.servings }} servings{% endif %}
   {%- if page.total_minutes %}, {{ page.total_minutes }} min{% endif %}
 </p>
-{% if page.image %}<img class="photo" src="{{ page.image }}" alt="{{ page.title | escape }}">{% endif %}
+{% if page.image %}<img class="photo" src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}">{% endif %}
 
 <h2>{% if site.tm_lang == "de" %}Zutaten{% else %}Ingredients{% endif %}</h2>
 <div class="card">
