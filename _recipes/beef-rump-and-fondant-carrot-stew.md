@@ -1,5 +1,5 @@
 ---
-title: Beef rump and fondant carrot stew
+title: Böfkarot
 description: A hearty beef rump stew with fondant carrots and celery, with rice steamed in the varoma.
 servings: 4
 prep_minutes: 15
@@ -69,9 +69,9 @@ notes: Rice is cooked in the varoma while the stew finishes below. Ensure at lea
 image: assets/recipes/beef-rump-and-fondant-carrot-stew.jpg
 ---
 
-# Beef rump and fondant carrot stew
+# Böfkarot
 
-![Beef rump and fondant carrot stew]({{ page.image | relative_url }})
+![Böfkarot]({{ page.image | relative_url }})
 
 A hearty beef rump stew with fondant carrots and celery, with rice steamed in the varoma.
 
