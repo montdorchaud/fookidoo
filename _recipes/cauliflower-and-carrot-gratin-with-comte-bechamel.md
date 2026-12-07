@@ -1,5 +1,5 @@
 ---
-title: Cauliflower and carrot gratin with Comté béchamel
+title: Grated comtéflower
 description: Steamed cauliflower and carrots topped with a creamy béchamel and grated Comté, finished under the grill.
 servings: 4
 prep_minutes: 15
@@ -68,7 +68,7 @@ steps:
 notes: Check cauliflower and carrots are tender after steaming; extend by 3 min if needed. Béchamel thickens on standing; if too thick, stir in a splash of milk before pouring over vegetables.
 ---
 
-# Cauliflower and carrot gratin with Comté béchamel
+# Grated comtéflower
 
 Steamed cauliflower and carrots topped with a creamy béchamel and grated Comté, finished under the grill.
 
