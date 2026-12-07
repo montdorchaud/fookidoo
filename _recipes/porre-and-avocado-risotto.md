@@ -1,5 +1,5 @@
 ---
-title: Porre and avocado risotto
+title: Risatto
 description: A creamy risotto for two with leek (porre) and avocado instead of butter.
 servings: 2
 prep_minutes: 10
@@ -54,9 +54,9 @@ notes: ''
 image: assets/recipes/porre-and-avocado-risotto.jpg
 ---
 
-# Porre and avocado risotto
+# Risatto
 
-![Porre and avocado risotto]({{ page.image | relative_url }})
+![Risatto]({{ page.image | relative_url }})
 
 A creamy risotto for two with leek (porre) and avocado instead of butter.
 
