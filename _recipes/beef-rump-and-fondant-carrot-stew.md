@@ -1,15 +1,15 @@
 ---
 title: Beef rump and fondant carrot stew
-description: A hearty beef rump stew with fondant carrots and garden vegetables, cooked gently in the Thermomix.
+description: A hearty beef rump stew with fondant carrots and celery, with rice steamed in the varoma.
 servings: 4
 prep_minutes: 15
-total_minutes: 65
+total_minutes: 70
 tags:
 - beef
 - stew
 - vegetables
 ingredients:
-- amount: 450
+- amount: 400
   unit: g
   name: beef rump steak, cut into 3 cm pieces
 - amount: 30
@@ -18,39 +18,27 @@ ingredients:
 - amount: 150
   unit: g
   name: onion, halved
-- amount: 250
+- amount: 300
   unit: g
   name: carrots, peeled and cut into fondant shapes
-- amount: 200
-  unit: g
-  name: baby potatoes, halved
 - amount: 150
   unit: g
   name: celery, sliced
-- amount: 150
-  unit: g
-  name: mushrooms, quartered
-- amount: 150
-  unit: g
-  name: canned chopped tomatoes
-- amount: 400
-  unit: g
-  name: beef stock
 - amount: 30
   unit: g
   name: tomato paste
 - amount: 2
   unit: ''
   name: sprigs thyme
-- amount: 1
-  unit: ''
-  name: bay leaf
-- amount: 100
+- amount: 500
   unit: g
-  name: frozen peas
-- amount: 1
-  unit: tbsp
-  name: chopped parsley
+  name: water
+- amount: 300
+  unit: g
+  name: rice
+- amount: 15
+  unit: g
+  name: flat-leaf parsley, chopped
 steps:
 - text: Place onion in mixing bowl and chop
   time_s: 5
@@ -64,44 +52,43 @@ steps:
   time_s: 300
   temp: 120
   speed: '1'
-- text: Add the vegetables, tomatoes, stock, tomato paste, thyme and bay leaf to the mixing bowl
+- text: Add carrots, celery, tomato paste, thyme and water to the mixing bowl
 - text: Put the simmering basket on the lid and cook
-  time_s: 2100
+  time_s: 1200
   temp: 100
   reverse: true
   speed: soft
-- text: Add peas to the mixing bowl
-- text: Put the simmering basket on the lid and cook
-  time_s: 300
-  temp: 100
-  reverse: true
-  speed: soft
-- text: Check the beef is cooked through and tender, then serve with parsley
-notes: Do not purée; keep the pieces intact. Check that the beef is fully cooked and tender before serving.
+- text: Remove the simmering basket, add rice to the varoma and place on the lid
+- text: Cook the stew and steam the rice
+  time_s: 1500
+  temp: varoma
+  speed: '1'
+- text: Stir in parsley
+- text: Check the beef is cooked through and tender, then serve
+notes: Rice is cooked in the varoma while the stew finishes below. Ensure at least 500 g water is in the bowl for varoma steam.
+image: assets/recipes/beef-rump-and-fondant-carrot-stew.jpg
 ---
 
 # Beef rump and fondant carrot stew
 
-A hearty beef rump stew with fondant carrots and garden vegetables, cooked gently in the Thermomix.
+![Beef rump and fondant carrot stew]({{ page.image | relative_url }})
 
-Serves 4 · prep 15 min · total 65 min
+A hearty beef rump stew with fondant carrots and celery, with rice steamed in the varoma.
+
+Serves 4 · prep 15 min · total 70 min
 
 ## Ingredients
 
-- 450 g beef rump steak, cut into 3 cm pieces
+- 400 g beef rump steak, cut into 3 cm pieces
 - 30 g olive oil
 - 150 g onion, halved
-- 250 g carrots, peeled and cut into fondant shapes
-- 200 g baby potatoes, halved
+- 300 g carrots, peeled and cut into fondant shapes
 - 150 g celery, sliced
-- 150 g mushrooms, quartered
-- 150 g canned chopped tomatoes
-- 400 g beef stock
 - 30 g tomato paste
 - 2 sprigs thyme
-- 1 bay leaf
-- 100 g frozen peas
-- 1 tbsp chopped parsley
+- 500 g water
+- 300 g rice
+- 15 g flat-leaf parsley, chopped
 
 ## Steps
 
@@ -109,12 +96,13 @@ Serves 4 · prep 15 min · total 65 min
 2. Scrape down the sides of the mixing bowl.
 3. Add oil and sauté 3 min/120°C/speed 1.
 4. Add beef pieces and sauté 5 min/120°C/speed 1.
-5. Add the vegetables, tomatoes, stock, tomato paste, thyme and bay leaf to the mixing bowl.
-6. Put the simmering basket on the lid and cook 35 min/100°C/reverse/speed soft.
-7. Add peas to the mixing bowl.
-8. Put the simmering basket on the lid and cook 5 min/100°C/reverse/speed soft.
-9. Check the beef is cooked through and tender, then serve with parsley.
+5. Add carrots, celery, tomato paste, thyme and water to the mixing bowl.
+6. Put the simmering basket on the lid and cook 20 min/100°C/reverse/speed soft.
+7. Remove the simmering basket, add rice to the varoma and place on the lid.
+8. Cook the stew and steam the rice 25 min/Varoma/speed 1.
+9. Stir in parsley.
+10. Check the beef is cooked through and tender, then serve.
 
 ## Notes
 
-Do not purée; keep the pieces intact. Check that the beef is fully cooked and tender before serving.
+Rice is cooked in the varoma while the stew finishes below. Ensure at least 500 g water is in the bowl for varoma steam.
